@@ -38,15 +38,14 @@ class HomePage extends StatelessWidget {
       ),
       body: Center(
         child: Container(
-          color: const Color.fromARGB(255, 56, 56, 57), // Warna luar container
-          padding: EdgeInsets.all(30), // Padding ke dalam 30px
-          child: Container(
-            color: Colors.brown, // Warna child agar terlihat perbedaannya
-            child: Text(
-              "Padding 30 di semua sisi",
-              style: TextStyle(fontSize: 18, color: Colors.white),
-            ),
-          ),
+          margin: EdgeInsets.all(20),
+          // height: 200,
+          // width: 220,
+          color: Colors.grey,
+          child: Text('Ini adalah body'),
+          alignment: Alignment.center,
+
+          // color: Colors.grey,
         ),
       ),
     );
