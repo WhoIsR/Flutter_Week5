@@ -25,6 +25,17 @@ class HomePage extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
-    return Scaffold(appBar: AppBar());
+    return Scaffold(
+      appBar: AppBar(
+        backgroundColor: Colors.deepOrange,
+        title: Text('Halaman Utama'),
+        actions: [
+          Icon(Icons.search),
+          SizedBox(width: 20),
+          Icon(Icons.more_vert),
+          SizedBox(width: 10),
+        ],
+      ),
+    );
   }
 }
