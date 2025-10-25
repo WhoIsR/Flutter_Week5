@@ -36,7 +36,11 @@ class HomePage extends StatelessWidget {
           SizedBox(width: 10),
         ],
       ),
-      body: Container(color: Colors.grey),
+      body: Container(
+        color: Colors.grey,
+        alignment: Alignment.center,
+        child: Text('Hello Flutter'),
+      ),
     );
   }
 }
