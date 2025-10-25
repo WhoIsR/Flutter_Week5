@@ -41,11 +41,19 @@ class HomePage extends StatelessWidget {
           margin: EdgeInsets.all(20),
           // height: 200,
           // width: 220,
-          color: Colors.grey,
+          // color: Colors.grey,
           child: Text('Ini adalah body'),
           alignment: Alignment.center,
-
           // color: Colors.grey,
+          decoration: BoxDecoration(
+            color: Colors.grey,
+            borderRadius: BorderRadius.circular(15),
+            gradient: LinearGradient(
+              begin: Alignment.topLeft,
+              end: Alignment.bottomRight,
+              colors: [Colors.grey, const Color.fromARGB(255, 192, 70, 70)],
+            ),
+          ),
         ),
       ),
     );
