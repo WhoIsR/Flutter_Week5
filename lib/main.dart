@@ -36,10 +36,18 @@ class HomePage extends StatelessWidget {
           SizedBox(width: 10),
         ],
       ),
-      body: Container(
-        color: Colors.grey,
-        alignment: Alignment.center,
-        child: Text('Hello Flutter'),
+      body: Center(
+        child: Container(
+          color: const Color.fromARGB(255, 56, 56, 57), // Warna luar container
+          padding: EdgeInsets.all(30), // Padding ke dalam 30px
+          child: Container(
+            color: Colors.brown, // Warna child agar terlihat perbedaannya
+            child: Text(
+              "Padding 30 di semua sisi",
+              style: TextStyle(fontSize: 18, color: Colors.white),
+            ),
+          ),
+        ),
       ),
     );
   }
